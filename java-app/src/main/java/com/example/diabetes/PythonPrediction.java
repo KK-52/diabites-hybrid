@@ -1,0 +1,1 @@
+package com.example.diabetes; public record PythonPrediction(int prediction,double probability,String modelMode,String message) {}

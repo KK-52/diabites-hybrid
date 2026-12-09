@@ -1,0 +1,4 @@
+package com.example.diabetes;
+import org.springframework.beans.factory.annotation.Value; import org.springframework.http.MediaType; import org.springframework.stereotype.Service; import org.springframework.web.client.RestClient; import java.util.Map;
+@Service public class PredictionService {private final RestClient client; public PredictionService(@Value("${ml.service.url}") String url){client=RestClient.builder().baseUrl(url).build();}
+public PythonPrediction predict(PatientInput p){Map<String,Object> b=Map.of("pregnancies",p.getPregnancies(),"glucose",p.getGlucose(),"blood_pressure",p.getBloodPressure(),"skin_thickness",p.getSkinThickness(),"insulin",p.getInsulin(),"bmi",p.getBmi(),"diabetes_pedigree_function",p.getDiabetesPedigreeFunction(),"age",p.getAge());return client.post().uri("/predict").contentType(MediaType.APPLICATION_JSON).body(b).retrieve().body(PythonPrediction.class);}}

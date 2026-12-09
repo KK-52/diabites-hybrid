@@ -1,0 +1,2 @@
+CREATE DATABASE IF NOT EXISTS diabetes_db; USE diabetes_db;
+CREATE TABLE IF NOT EXISTS prediction_history (id BIGINT AUTO_INCREMENT PRIMARY KEY, patient_label VARCHAR(100) NOT NULL, pregnancies DOUBLE, glucose DOUBLE, blood_pressure DOUBLE, skin_thickness DOUBLE, insulin DOUBLE, bmi DOUBLE, diabetes_pedigree_function DOUBLE, age DOUBLE, prediction VARCHAR(40), risk_probability DOUBLE, model_mode VARCHAR(40), created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP);

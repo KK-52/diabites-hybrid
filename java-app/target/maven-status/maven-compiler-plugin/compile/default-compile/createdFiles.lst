@@ -1,0 +1,7 @@
+com\example\diabetes\PredictionService.class
+com\example\diabetes\PredictionRecord.class
+com\example\diabetes\PredictionRepository.class
+com\example\diabetes\DiabetesApplication.class
+com\example\diabetes\PatientInput.class
+com\example\diabetes\PythonPrediction.class
+com\example\diabetes\WebController.class

@@ -1,0 +1,1 @@
+package com.example.diabetes; import org.springframework.data.jpa.repository.JpaRepository; import java.util.List; public interface PredictionRepository extends JpaRepository<PredictionRecord,Long>{List<PredictionRecord> findTop50ByOrderByCreatedAtDesc();}
